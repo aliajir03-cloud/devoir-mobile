@@ -1,4 +1,4 @@
-def _dossier_donnees(self):
+ def _dossier_donnees(self):
         app = App.get_running_app()
         if app and getattr(app, "user_data_dir", None):
             os.makedirs(app.user_data_dir, exist_ok=True)
